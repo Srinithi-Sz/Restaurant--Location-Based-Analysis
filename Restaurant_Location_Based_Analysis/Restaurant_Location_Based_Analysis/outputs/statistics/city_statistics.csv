@@ -1,0 +1,142 @@
+﻿City,Restaurants,Rated restaurants,Average rating,Average price range,Online delivery %,Top 3 cuisines,Average cost for two,Currency,Share of all restaurants %
+New Delhi,5473,4048,3.3,1.62,27.21,"North Indian (2425), Chinese (1638), Fast Food (1304)",596.09,Indian Rupees(Rs.),57.3
+Gurgaon,1118,890,3.33,1.86,38.01,"North Indian (508), Chinese (324), Fast Food (220)",714.02,Indian Rupees(Rs.),11.71
+Noida,1080,696,3.16,1.6,33.7,"North Indian (532), Chinese (384), Fast Food (265)",539.49,Indian Rupees(Rs.),11.31
+Faridabad,251,151,3.1,1.45,13.94,"North Indian (122), Chinese (96), Fast Food (69)",447.61,Indian Rupees(Rs.),2.63
+Ghaziabad,25,23,3.1,1.8,40.0,"North Indian (10), Fast Food (8), Chinese (6)",602.0,Indian Rupees(Rs.),0.26
+Bhubaneshwar,21,21,3.98,1.86,0.0,"Chinese (12), North Indian (10), Cafe (8)",678.57,Indian Rupees(Rs.),0.22
+Lucknow,21,21,4.2,2.57,0.0,"Cafe (8), North Indian (8), Continental (7)",859.52,Indian Rupees(Rs.),0.22
+Guwahati,21,21,4.19,2.52,0.0,"Chinese (11), Continental (10), Cafe (8)",821.43,Indian Rupees(Rs.),0.22
+Ahmedabad,21,21,4.16,2.57,52.38,"Continental (12), Italian (10), North Indian (9)",857.14,Indian Rupees(Rs.),0.22
+Amritsar,21,21,3.69,1.81,0.0,"North Indian (15), Fast Food (6), Chinese (4)",480.95,Indian Rupees(Rs.),0.22
+Abu Dhabi,20,20,4.3,3.3,55.0,"Indian (7), American (4), Chinese (3)",182.0,Emirati Diram(AED),0.21
+Albany,20,20,3.56,1.7,0.0,"American (4), Steak (4), Bar Food (3)",23.24,Dollar($),0.21
+Agra,20,20,3.96,2.65,0.0,"North Indian (15), Mughlai (9), Chinese (6)",1252.94,Indian Rupees(Rs.),0.21
+Savannah,20,20,4.15,2.35,0.0,"American (8), Breakfast (5), Sandwich (5)",32.5,Dollar($),0.21
+Surat,20,20,3.94,2.65,0.0,"Italian (9), Chinese (6), Mexican (6)",812.5,Indian Rupees(Rs.),0.21
+Augusta,20,20,4.13,2.15,0.0,"American (3), Mexican (3), Sandwich (3)",27.0,Dollar($),0.21
+Aurangabad,20,20,3.38,2.2,0.0,"North Indian (15), Chinese (9), Continental (4)",622.5,Indian Rupees(Rs.),0.21
+Auckland,20,20,4.28,3.05,0.0,"Cafe (5), European (4), Desserts (3)",68.25,NewZealand($),0.21
+Athens,20,20,4.2,1.6,0.0,"American (5), Sandwich (5), Italian (4)",19.0,Dollar($),0.21
+Ankara,20,20,4.3,2.8,0.0,"Kebab (10), Turkish Pizza (8), Cafe (4)",87.25,Turkish Lira(TL),0.21
+Allahabad,20,20,3.4,2.65,0.0,"North Indian (12), Chinese (8), Fast Food (8)",544.74,Indian Rupees(Rs.),0.21
+Chennai,20,20,4.31,2.45,65.0,"North Indian (11), Chinese (6), Italian (6)",1085.0,Indian Rupees(Rs.),0.21
+Des Moines,20,20,4.24,2.15,0.0,"American (5), Asian (3), BBQ (3)",28.0,Dollar($),0.21
+Davenport,20,18,4.13,2.0,0.0,"American (8), Mexican (3), BBQ (2)",26.58,Dollar($),0.21
+Dehradun,20,20,4.05,3.05,0.0,"Chinese (11), North Indian (11), Cafe (6)",765.79,Indian Rupees(Rs.),0.21
+Boise,20,20,4.26,2.05,0.0,"American (8), Burger (3), Pizza (3)",27.25,Dollar($),0.21
+Cedar Rapids/Iowa City,20,20,4.16,2.05,0.0,"American (7), Breakfast (4), Burger (4)",25.75,Dollar($),0.21
+Birmingham,20,19,3.87,2.4,0.0,"British (4), Indian (4), Cafe (3)",39.0,Pounds(��),0.21
+Bangalore,20,20,4.38,2.7,35.0,"Italian (8), North Indian (8), Cafe (6)",1232.5,Indian Rupees(Rs.),0.21
+Edinburgh,20,20,4.09,2.9,0.0,"Cafe (6), Bakery (3), British (3)",38.5,Pounds(��),0.21
+Doha,20,20,4.06,3.65,0.0,"Indian (7), American (3), Chinese (3)",223.75,Qatari Rial(QR),0.21
+Dubuque,20,20,3.54,1.9,0.0,"American (9), Burger (5), Pizza (5)",25.0,Dollar($),0.21
+Dubai,20,20,4.37,3.05,30.0,"Indian (11), American (4), Burger (4)",211.75,Emirati Diram(AED),0.21
+Dalton,20,20,4.11,1.4,0.0,"American (6), BBQ (5), Southern (4)",16.0,Dollar($),0.21
+Macon,20,20,4.12,2.05,0.0,"Sushi (4), American (3), Greek (3)",27.25,Dollar($),0.21
+Ludhiana,20,20,3.98,2.65,0.0,"North Indian (11), Chinese (10), Continental (9)",1160.0,Indian Rupees(Rs.),0.21
+London,20,20,4.54,3.0,0.0,"Indian (5), Curry (4), American (3)",64.5,Pounds(��),0.21
+Gainesville,20,20,4.04,1.75,0.0,"Sandwich (6), American (5), Seafood (5)",21.25,Dollar($),0.21
+Jaipur,20,20,4.13,2.85,50.0,"Continental (13), Italian (10), North Indian (10)",1310.0,Indian Rupees(Rs.),0.21
+Indore,20,20,3.97,2.75,0.0,"North Indian (9), Cafe (8), Italian (8)",960.0,Indian Rupees(Rs.),0.21
+Goa,20,20,4.24,3.65,0.0,"Goan (11), Seafood (11), North Indian (10)",1175.0,Indian Rupees(Rs.),0.21
+Colombo,20,20,3.87,2.85,0.0,"American (6), Cafe (4), Desserts (4)",2375.0,Sri Lankan Rupee(LKR),0.21
+Columbus,20,20,4.03,2.15,0.0,"American (5), Steak (5), Pizza (4)",28.16,Dollar($),0.21
+Cape Town,20,20,4.11,3.2,0.0,"Cafe (7), Sushi (6), Burger (4)",297.2,Rand(R),0.21
+Bhopal,20,20,3.95,2.15,0.0,"Fast Food (8), North Indian (7), Chinese (6)",620.0,Indian Rupees(Rs.),0.21
+Kochi,20,20,4.08,2.05,25.0,"Cafe (7), Kerala (7), Chinese (6)",730.0,Indian Rupees(Rs.),0.21
+Kolkata,20,20,4.26,2.85,40.0,"North Indian (12), Chinese (10), Continental (6)",1272.5,Indian Rupees(Rs.),0.21
+Kanpur,20,20,3.82,2.7,0.0,"North Indian (10), Chinese (7), Fast Food (7)",1016.67,Indian Rupees(Rs.),0.21
+Manchester,20,20,4.04,2.7,0.0,"American (5), Indian (5), British (3)",49.25,Pounds(��),0.21
+Mangalore,20,20,3.74,2.5,0.0,"North Indian (9), Chinese (6), Continental (5)",782.5,Indian Rupees(Rs.),0.21
+Sioux City,20,20,3.76,1.9,0.0,"American (6), Steak (4), Asian (3)",24.25,Dollar($),0.21
+Singapore,20,20,3.58,3.65,0.0,"American (5), French (4), Singaporean (4)",155.75,Dollar($),0.21
+S��o Paulo,20,17,4.15,3.6,0.0,"Brazilian (10), Beverages (3), Italian (3)",157.25,Brazilian Real(R$),0.21
+Tampa Bay,20,20,4.41,2.55,0.0,"Seafood (5), American (4), Steak (4)",34.75,Dollar($),0.21
+Varanasi,20,20,3.51,2.45,0.0,"North Indian (12), Chinese (6), Cafe (4)",561.11,Indian Rupees(Rs.),0.21
+Wellington City,20,20,4.25,3.25,0.0,"Cafe (9), European (4), Kiwi (4)",71.25,NewZealand($),0.21
+Waterloo,20,20,3.65,1.75,0.0,"American (5), Chinese (3), Pizza (3)",21.25,Dollar($),0.21
+Vizag,20,20,4.0,2.35,0.0,"North Indian (10), Chinese (8), Biryani (5)",780.0,Indian Rupees(Rs.),0.21
+Vadodara,20,20,4.03,2.6,0.0,"North Indian (8), Italian (7), Mexican (5)",820.0,Indian Rupees(Rs.),0.21
+Valdosta,20,20,3.72,2.25,0.0,"Mexican (4), Seafood (3), Southern (3)",29.25,Dollar($),0.21
+Sharjah,20,20,4.03,3.3,55.0,"Indian (7), Chinese (4), American (3)",105.5,Emirati Diram(AED),0.21
+Rest of Hawaii,20,20,4.41,2.35,0.0,"Seafood (8), Hawaiian (7), American (5)",31.75,Dollar($),0.21
+Rio de Janeiro,20,19,4.49,3.5,0.0,"Brazilian (13), Bar Food (7), Healthy Food (2)",126.75,Brazilian Real(R$),0.21
+Pretoria,20,20,4.19,3.7,0.0,"Burger (7), Grill (6), Cafe (4)",492.25,Rand(R),0.21
+Pensacola,20,20,4.2,2.35,0.0,"Seafood (8), Burger (4), Italian (3)",30.25,Dollar($),0.21
+Puducherry,20,20,3.73,3.0,0.0,"Continental (6), North Indian (5), Cafe (4)",842.5,Indian Rupees(Rs.),0.21
+Pune,20,20,4.22,2.95,35.0,"North Indian (11), Continental (9), Italian (6)",1337.5,Indian Rupees(Rs.),0.21
+Pocatello,20,19,3.67,1.8,0.0,"American (5), Pizza (5), Sandwich (4)",23.06,Dollar($),0.21
+Ranchi,20,20,3.45,2.05,0.0,"North Indian (16), Chinese (14), South Indian (6)",735.0,Indian Rupees(Rs.),0.21
+Patna,20,20,3.45,2.45,0.0,"North Indian (15), Chinese (14), Fast Food (5)",797.5,Indian Rupees(Rs.),0.21
+Orlando,20,20,4.47,2.9,0.0,"American (5), Sandwich (3), Asian (2)",40.25,Dollar($),0.21
+Nashik,20,20,3.52,2.8,0.0,"North Indian (11), Chinese (5), Cafe (3)",662.5,Indian Rupees(Rs.),0.21
+Mysore,20,20,3.7,2.45,0.0,"North Indian (12), Chinese (7), Continental (6)",814.5,Indian Rupees(Rs.),0.21
+Nagpur,20,20,3.96,2.3,50.0,"Chinese (8), Cafe (7), North Indian (7)",715.0,Indian Rupees(Rs.),0.21
+Mumbai,20,20,4.08,2.75,35.0,"Italian (9), Desserts (8), Chinese (7)",1072.5,Indian Rupees(Rs.),0.21
+Coimbatore,20,20,4.14,2.4,35.0,"North Indian (10), Chinese (5), Continental (4)",782.5,Indian Rupees(Rs.),0.21
+Bras�_lia,20,19,3.68,3.1,0.0,"Brazilian (3), American (2), Cafe (2)",120.0,Brazilian Real(R$),0.21
+Hyderabad,18,18,4.34,2.89,38.89,"North Indian (9), Chinese (6), Continental (5)",1361.11,Indian Rupees(Rs.),0.19
+Chandigarh,18,18,4.05,2.5,33.33,"North Indian (6), American (4), Chinese (4)",1072.22,Indian Rupees(Rs.),0.19
+Jakarta,16,16,4.36,3.0,0.0,"Western (8), Indonesian (4), Cafe (3)",308437.5,Indonesian Rupiah(IDR),0.17
+��stanbul,14,14,4.29,2.86,0.0,"Cafe (4), Desserts (4), Restaurant Cafe (4)",81.43,Turkish Lira(TL),0.15
+Sandton,11,11,4.3,3.82,0.0,"Italian (4), Burger (2), Contemporary (2)",375.91,Rand(R),0.12
+Johannesburg,6,6,4.2,4.0,0.0,"American (2), Burger (2), Pizza (2)",470.0,Rand(R),0.06
+Mandaluyong City,4,4,4.62,3.75,0.0,"Japanese (2), Asian (1), Chinese (1)",2000.0,Botswana Pula(P),0.04
+Taguig City,4,4,4.53,3.5,0.0,"American (3), Cafe (2), Italian (2)",1725.0,Botswana Pula(P),0.04
+Pasay City,3,3,4.37,4.0,0.0,"Asian (3), European (3), Filipino (1)",3333.33,Botswana Pula(P),0.03
+Pasig City,3,3,4.63,3.0,0.0,"Filipino (2), American (1), Desserts (1)",933.33,Botswana Pula(P),0.03
+Bogor,2,2,3.85,2.5,0.0,"Beverages (1), Cafe (1), Desserts (1)",160000.0,Indonesian Rupiah(IDR),0.02
+Inner City,2,2,4.9,4.0,0.0,"Contemporary (1), European (1), Tapas (1)",1120.0,Rand(R),0.02
+Secunderabad,2,2,4.5,2.0,50.0,"Cafe (1), Chinese (1), Continental (1)",825.0,Indian Rupees(Rs.),0.02
+Tangerang,2,2,4.3,3.0,0.0,"Indonesian (2), Sunda (1)",250000.0,Indonesian Rupiah(IDR),0.02
+Santa Rosa,2,2,3.8,3.0,0.0,"Italian (2), American (1), Cafe (1)",825.0,Botswana Pula(P),0.02
+San Juan City,2,2,4.25,3.0,0.0,"Filipino (1), Korean (1)",850.0,Botswana Pula(P),0.02
+Hepburn Springs,2,2,3.8,1.5,0.0,"Cafe (2), Coffee and Tea (1), Fusion (1)",13.5,Dollar($),0.02
+Makati City,2,2,4.65,3.0,0.0,"Japanese (2), Desserts (1), French (1)",1150.0,Botswana Pula(P),0.02
+Balingup,1,1,3.2,2.0,0.0,Modern Australian (1),20.0,Dollar($),0.01
+Armidale,1,1,3.5,2.0,0.0,"Bar Food (1), Steak (1)",20.0,Dollar($),0.01
+Cochrane,1,1,3.1,2.0,0.0,"Asian (1), Japanese (1)",25.0,Dollar($),0.01
+Beechworth,1,1,4.6,2.0,0.0,"Bar Food (1), Pizza (1)",20.0,Dollar($),0.01
+Huskisson,1,1,4.1,2.0,0.0,"Breakfast (1), Modern Australian (1)",20.0,Dollar($),0.01
+Inverloch,1,1,3.7,1.0,0.0,"Burger (1), Coffee and Tea (1), Modern Australian (1)",7.0,Dollar($),0.01
+Forrest,1,1,3.7,2.0,0.0,"Australian (1), Cafe (1)",20.0,Dollar($),0.01
+Clatskanie,1,1,4.3,1.0,0.0,"American (1), Breakfast (1), Desserts (1)",10.0,Dollar($),0.01
+Chatham-Kent,1,1,3.7,2.0,0.0,"Japanese (1), Sushi (1)",25.0,Dollar($),0.01
+Bandung,1,1,4.2,3.0,0.0,"Cafe (1), Coffee and Tea (1), Western (1)",150000.0,Indonesian Rupiah(IDR),0.01
+Consort,1,1,3.0,2.0,0.0,"Canadian (1), Chinese (1)",25.0,Dollar($),0.01
+Dicky Beach,1,1,3.6,1.0,0.0,"Coffee and Tea (1), Modern Australian (1), Tea (1)",7.0,Dollar($),0.01
+East Ballina,1,1,4.1,2.0,0.0,Cafe (1),20.0,Dollar($),0.01
+Fernley,1,1,3.7,1.0,0.0,Mexican (1),10.0,Dollar($),0.01
+Macedon,1,1,3.5,2.0,0.0,Cafe (1),20.0,Dollar($),0.01
+Lakeview,1,1,3.6,1.0,0.0,"Burger (1), Desserts (1), Sandwich (1)",10.0,Dollar($),0.01
+Lincoln,1,1,4.5,2.0,0.0,Thai (1),25.0,Dollar($),0.01
+Lorn,1,1,3.6,2.0,0.0,"Breakfast (1), Coffee and Tea (1)",20.0,Dollar($),0.01
+Lakes Entrance,1,1,3.8,1.0,0.0,"Breakfast (1), Coffee and Tea (1)",7.0,Dollar($),0.01
+Flaxton,1,1,3.5,3.0,0.0,"Modern Australian (1), Tea (1)",30.0,Dollar($),0.01
+Penola,1,1,3.4,2.0,0.0,"Cafe (1), Coffee and Tea (1), Sandwich (1)",20.0,Dollar($),0.01
+Mayfield,1,1,2.9,2.0,0.0,Asian (1),20.0,Dollar($),0.01
+Montville,1,1,2.4,3.0,0.0,"Coffee and Tea (1), Modern Australian (1)",30.0,Dollar($),0.01
+Monroe,1,1,3.6,2.0,0.0,"Italian (1), Pizza (1)",25.0,Dollar($),0.01
+Mohali,1,1,4.3,2.0,100.0,"Continental (1), North Indian (1)",550.0,Indian Rupees(Rs.),0.01
+Miller,1,1,3.4,1.0,0.0,,,,0.01
+Mc Millan,1,1,2.4,1.0,0.0,"Breakfast (1), Burger (1)",10.0,Dollar($),0.01
+Middleton Beach,1,1,3.8,3.0,0.0,"Bar Food (1), Modern Australian (1)",30.0,Dollar($),0.01
+Ojo Caliente,1,1,3.6,3.0,0.0,"American (1), International (1), Southwestern (1)",40.0,Dollar($),0.01
+Palm Cove,1,1,4.4,3.0,0.0,"Mediterranean (1), Seafood (1)",30.0,Dollar($),0.01
+Quezon City,1,1,4.8,3.0,0.0,"Filipino (1), Mexican (1)",800.0,Botswana Pula(P),0.01
+Princeton,1,1,4.0,4.0,0.0,Seafood (1),70.0,Dollar($),0.01
+Potrero,1,1,3.3,2.0,0.0,"American (1), BBQ (1), Burger (1)",25.0,Dollar($),0.01
+Phillip Island,1,1,3.7,2.0,0.0,"Breakfast (1), Coffee and Tea (1), Modern Australian (1)",20.0,Dollar($),0.01
+Panchkula,1,1,4.2,4.0,0.0,"Middle Eastern (1), North Indian (1), Pizza (1)",2000.0,Indian Rupees(Rs.),0.01
+Paynesville,1,1,2.6,4.0,0.0,Modern Australian (1),120.0,Dollar($),0.01
+Tagaytay City,1,1,4.5,3.0,0.0,Filipino (1),1200.0,Botswana Pula(P),0.01
+Randburg,1,1,4.3,3.0,0.0,Cafe (1),200.0,Rand(R),0.01
+Victor Harbor,1,1,3.6,2.0,0.0,"Australian (1), Coffee and Tea (1), Tapas (1)",20.0,Dollar($),0.01
+Vernonia,1,1,4.3,1.0,0.0,"Coffee and Tea (1), Mediterranean (1)",10.0,Dollar($),0.01
+Tanunda,1,1,4.4,3.0,0.0,"Australian (1), Modern Australian (1)",30.0,Dollar($),0.01
+Trentham East,1,1,4.1,2.0,0.0,Australian (1),20.0,Dollar($),0.01
+Weirton,1,1,3.9,2.0,0.0,"Burger (1), Greek (1), Sandwich (1)",25.0,Dollar($),0.01
+Vineland Station,1,1,4.3,4.0,0.0,"Italian (1), Mediterranean (1), Pizza (1)",70.0,Dollar($),0.01
+Winchester Bay,1,1,3.2,2.0,0.0,"Burger (1), Seafood (1), Steak (1)",25.0,Dollar($),0.01
+Yorkton,1,1,3.3,2.0,0.0,Asian (1),25.0,Dollar($),0.01
